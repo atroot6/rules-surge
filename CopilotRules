@@ -1,0 +1,13 @@
+# CopilotRules
+# 你可以放到 GitHub 或本地，然后在 Surge 配置中引用
+
+DOMAIN-SUFFIX,copilot.microsoft.com
+DOMAIN-SUFFIX,copilot-proxy.microsoft.com
+DOMAIN-SUFFIX,copilot.microsoft365.com
+DOMAIN-SUFFIX,bingcopilot.microsoft.com
+DOMAIN-SUFFIX,assets.msn.com
+DOMAIN-SUFFIX,edge.microsoft.com
+DOMAIN-SUFFIX,api.msn.com
+DOMAIN-SUFFIX,arc.msn.com
+DOMAIN-SUFFIX,services.bingapis.com
+DOMAIN-SUFFIX,www.bing.com
